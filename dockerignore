@@ -1,0 +1,9 @@
+target/
+.git/
+.idea/
+*.iml
+nb-configuration.xml
+nbactions.xml
+.settings/
+.classpath
+.project
